@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto de Tostado Sur: reserva una mesa, pide café en grano o resuelve tus dudas. Dirección, horarios y teléfono en Ñuñoa, Santiago.">
+  <title>Contacto · Tostado Sur</title>
+  <link rel="stylesheet" href="estilos/estilos.css">
+</head>
+<body>
+  <a class="salto-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="encabezado">
+    <div class="contenedor barra">
+      <a class="marca" href="PaginaInicio.html">
+        <span class="marca__sello" aria-hidden="true">TS</span>
+        <span>Tostado Sur</span>
+      </a>
+      <nav class="navegacion" aria-label="Navegación principal">
+        <ul>
+          <li><a href="PaginaInicio.html">Inicio</a></li>
+          <li><a href="Carta.html">Carta</a></li>
+          <li><a href="Tostaduria.html">Tostaduría</a></li>
+          <li><a href="Espacio.html">Espacio</a></li>
+          <li><a href="Contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="portada-interna">
+      <div class="contenedor">
+        <ul class="migas">
+          <li><a href="PaginaInicio.html">Inicio</a></li>
+          <li>Contacto</li>
+        </ul>
+        <p class="etiqueta">Hablemos</p>
+        <h1>Reservas, pedidos y consultas</h1>
+        <p>
+          Escríbenos para reservar una mesa, encargar café en grano o preguntar por
+          pedidos especiales. Respondemos dentro del mismo día hábil y confirmamos cada
+          reserva por correo o teléfono.
+        </p>
+      </div>
+    </section>
+
+    <section class="seccion" id="reserva" aria-labelledby="titulo-formulario">
+      <div class="contenedor">
+        <div class="contacto-rejilla">
+          <div>
+            <div class="cabecera-seccion">
+              <p class="etiqueta">Formulario</p>
+              <h2 id="titulo-formulario">Cuéntanos qué necesitas</h2>
+              <p>
+                Los campos marcados con <span class="obligatorio">*</span> son
+                obligatorios. Para reservas de más de 8 personas, escríbenos directamente
+                al correo del local.
+              </p>
+            </div>
+
+            <form class="formulario" action="mailto:hola@tostadosur.cl" method="post" enctype="text/plain">
+              <fieldset>
+                <legend>Tus datos</legend>
+                <div class="campos">
+                  <div class="campo">
+                    <label for="nombre">Nombre completo <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+                  </div>
+                  <div class="campo">
+                    <label for="correo">Correo electrónico <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <input type="email" id="correo" name="correo" autocomplete="email" required>
+                  </div>
+                  <div class="campo">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono" autocomplete="tel" placeholder="+56 9 1234 5678">
+                  </div>
+                  <div class="campo">
+                    <label for="tipo">Tipo de solicitud <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <select id="tipo" name="tipo" required>
+                      <option value="">Selecciona una opción</option>
+                      <option value="reserva">Reserva de mesa</option>
+                      <option value="grano">Pedido de café en grano</option>
+                      <option value="evento">Pedido para evento u oficina</option>
+                      <option value="consulta">Consulta general</option>
+                    </select>
+                  </div>
+                </div>
+              </fieldset>
+
+              <fieldset>
+                <legend>Detalle de la reserva o pedido</legend>
+                <div class="campos">
+                  <div class="campo">
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" name="fecha">
+                  </div>
+                  <div class="campo">
+                    <label for="personas">Cantidad de personas</label>
+                    <input type="number" id="personas" name="personas" min="1" max="8" step="1" value="2">
+                    <span class="campo__ayuda">Máximo 8 personas por reserva.</span>
+                  </div>
+                  <div class="campo campo--ancho">
+                    <label for="mensaje">Mensaje <span class="obligatorio" aria-hidden="true">*</span></label>
+                    <textarea id="mensaje" name="mensaje" required placeholder="Cuéntanos el horario que prefieres, si necesitas enchufe, si vienes con mascota, etc."></textarea>
+                  </div>
+                </div>
+              </fieldset>
+
+              <div class="casilla">
+                <input type="checkbox" id="acepto" name="acepto" required>
+                <label for="acepto">
+                  Acepto que Tostado Sur use mis datos únicamente para responder esta
+                  solicitud.
+                </label>
+              </div>
+
+              <button class="boton" type="submit">Enviar solicitud</button>
+              <p class="campo__ayuda campo__ayuda--separada">
+                Al enviar se abrirá tu programa de correo con el mensaje preparado. Si
+                prefieres, escríbenos directo a
+                <a href="mailto:hola@tostadosur.cl">hola@tostadosur.cl</a>.
+              </p>
+            </form>
+          </div>
+
+          <aside class="datos" aria-label="Datos de contacto del local">
+            <div class="dato" id="ubicacion">
+              <h3>Dirección</h3>
+              <address>
+                Av. Italia 1432<br>
+                Ñuñoa, Santiago<br>
+                Chile
+              </address>
+              <p>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Italia+1432,+%C3%91u%C3%B1oa,+Santiago"
+                   target="_blank" rel="noopener noreferrer">Abrir en Google Maps</a>
+              </p>
+            </div>
+
+            <div class="dato">
+              <h3>Horarios de atención</h3>
+              <table class="mini-tabla">
+                <tbody>
+                  <tr><th scope="row">Lunes a viernes</th><td>8:00 – 20:00</td></tr>
+                  <tr><th scope="row">Sábado</th><td>9:00 – 21:00</td></tr>
+                  <tr><th scope="row">Domingo</th><td>9:00 – 18:00</td></tr>
+                  <tr><th scope="row">Feriados</th><td>10:00 – 16:00</td></tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="dato">
+              <h3>Contacto directo</h3>
+              <p>
+                Teléfono y WhatsApp:<br>
+                <a href="tel:+56941235678">+56 9 4123 5678</a>
+              </p>
+              <p>
+                Correo:<br>
+                <a href="mailto:hola@tostadosur.cl">hola@tostadosur.cl</a>
+              </p>
+              <p>
+                Instagram:<br>
+                <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">@tostadosur.cafe</a>
+              </p>
+            </div>
+
+            <div class="dato">
+              <h3>Cómo llegar</h3>
+              <p>
+                Metro Ñuñoa (Línea 3) a seis cuadras. Buses 505 y 514 por Av. Italia. Hay
+                estacionamiento para bicicletas frente al local; autos sólo en la calle.
+              </p>
+            </div>
+
+            <div class="dato">
+              <h3>Antes de reservar</h3>
+              <ul class="lista-marcada">
+                <li>Guardamos la mesa 15 minutos de tolerancia.</li>
+                <li>El patio interior acepta mascotas con correa.</li>
+                <li>Los pedidos de grano se preparan en 48 horas.</li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+
+        <div class="preguntas">
+          <div class="cabecera-seccion">
+            <p class="etiqueta">Preguntas frecuentes</p>
+            <h2>Lo que más nos consultan</h2>
+          </div>
+
+          <details>
+            <summary>¿Puedo trabajar o estudiar en el local?</summary>
+            <p>
+              Sí. El salón principal y la mesa comunitaria tienen enchufes y wifi sin
+              costo. Te pedimos usar audífonos en las videollamadas y liberar mesas de
+              cuatro personas si el local está lleno.
+            </p>
+          </details>
+          <details>
+            <summary>¿Venden café en grano para llevar?</summary>
+            <p>
+              Todos los días. Tenemos bolsas de 250 g y 1 kg de nuestros tres orígenes, con
+              la fecha de tueste en la etiqueta. Si lo quieres molido, indícanos el método
+              y lo ajustamos al momento.
+            </p>
+          </details>
+          <details>
+            <summary>¿Aceptan grupos y eventos?</summary>
+            <p>
+              Reservamos la mesa comunitaria para grupos de hasta 10 personas y ofrecemos
+              catas guiadas. Para eventos más grandes o pedidos corporativos, escríbenos
+              con al menos una semana de anticipación.
+            </p>
+          </details>
+          <details>
+            <summary>¿Tienen opciones sin gluten y veganas?</summary>
+            <p>
+              Sí, aunque la cocina comparte superficies con gluten, lácteos y frutos secos.
+              Revisa la sección de pastelería de la carta y consulta al equipo por las
+              opciones del día.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__rejilla">
+      <div>
+        <p class="pie__marca">Tostado Sur</p>
+        <p>
+          Cafetería de especialidad y tostaduría de barrio. Tostamos cada semana en
+          pequeños lotes en Ñuñoa, Santiago.
+        </p>
+      </div>
+      <div>
+        <h2 class="pie__titulo">Visítanos</h2>
+        <address>
+          Av. Italia 1432, Ñuñoa<br>
+          Santiago, Chile<br>
+          <a href="tel:+56941235678">+56 9 4123 5678</a><br>
+          <a href="mailto:hola@tostadosur.cl">hola@tostadosur.cl</a>
+        </address>
+      </div>
+      <div>
+        <h2 class="pie__titulo">Horarios</h2>
+        <ul class="pie__lista">
+          <li><span>Lunes a viernes</span><span>8:00 – 20:00</span></li>
+          <li><span>Sábado</span><span>9:00 – 21:00</span></li>
+          <li><span>Domingo</span><span>9:00 – 18:00</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="contenedor pie__base">
+      <p>© 2026 Tostado Sur · Sitio desarrollado por Rene Rivera</p>
+      <p><a href="Contacto.html">Reservas, pedidos y consultas</a></p>
+    </div>
+  </footer>
+</body>
+</html>
